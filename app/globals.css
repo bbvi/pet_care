@@ -1,0 +1,33 @@
+﻿:root {
+  --bg: #fffaf4;
+  --surface: #ffffff;
+  --ink: #24323d;
+  --muted: #657483;
+  --brand: #ef7a3a;
+  --brand-deep: #d96526;
+  --mint: #87c9b8;
+  --line: #ecdccf;
+  --shadow: 0 12px 30px rgba(36, 50, 61, 0.12);
+  --radius: 16px;
+  --radius-lg: 28px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 15%, #ffd7be 0 10%, transparent 11%),
+    radial-gradient(circle at 85% 8%, #bce6da 0 12%, transparent 13%),
+    linear-gradient(180deg, #fff9f1 0%, #fff4e9 40%, #fffdf8 100%);
+  line-height: 1.6;
+}
