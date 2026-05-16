@@ -143,6 +143,29 @@ export default function Home() {
                   时间
                   <input type="datetime-local" name="time" />
                 </label>
+                <label>
+                  宠物类型
+                  <select name="petType" defaultValue="">
+                    <option value="" disabled>
+                      请选择宠物类型
+                    </option>
+                    <option value="dog">狗狗</option>
+                    <option value="cat">猫咪</option>
+                    <option value="other">其他</option>
+                  </select>
+                </label>
+                <label>
+                  服务类型
+                  <select name="serviceType" defaultValue="">
+                    <option value="" disabled>
+                      请选择服务类型
+                    </option>
+                    <option value="basic">基础洗护</option>
+                    <option value="grooming">造型精修</option>
+                    <option value="deepcare">深层护理</option>
+                    <option value="deshedding">换毛季除毛</option>
+                  </select>
+                </label>
                 <label className={styles.fullWidth}>
                   备注
                   <textarea name="note" rows={3} placeholder="如宠物品种、体型、特殊需求" />
